@@ -1,0 +1,14 @@
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\bin\Debug\net8.0\bank_system_task.exe
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\bin\Debug\net8.0\bank_system_task.deps.json
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\bin\Debug\net8.0\bank_system_task.runtimeconfig.json
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\bin\Debug\net8.0\bank_system_task.dll
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\bin\Debug\net8.0\bank_system_task.pdb
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\obj\Debug\net8.0\bank_system_task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\obj\Debug\net8.0\bank_system_task.AssemblyInfoInputs.cache
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\obj\Debug\net8.0\bank_system_task.AssemblyInfo.cs
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\obj\Debug\net8.0\bank_system_task.csproj.CoreCompileInputs.cache
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\obj\Debug\net8.0\bank_system_task.dll
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\obj\Debug\net8.0\refint\bank_system_task.dll
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\obj\Debug\net8.0\bank_system_task.pdb
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\obj\Debug\net8.0\bank_system_task.genruntimeconfig.cache
+C:\Users\Rabee\source\repos\bank_system_task\bank_system_task\obj\Debug\net8.0\ref\bank_system_task.dll
